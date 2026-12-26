@@ -52,3 +52,7 @@
 ## المكتبات
 
 [three.js](https://threejs.org) r147 برخصة MIT، ومتضمنة في `three.min.js`.
+
+## الأصوات
+
+مصادر ورخص كل الأصوات في [SOUNDS.md](SOUNDS.md).
